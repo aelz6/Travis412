@@ -24,6 +24,13 @@ public class SimpleCalculatorTest {
 		assertEquals(calc.multiply(6, 2), 12);
 	}
 
+	@Test
+	public void testDivide() {
+		SimpleCalculator calc = new SimpleCalculator();
+		assertEquals(calc.divide(16, 2), 8);
+	}
+
+
 
 
 
