@@ -37,9 +37,9 @@ public class SimpleCalculatorTest {
 	}
 
 	@Test
-	public void testMultiplyByZero(){
+	public void testMinusEqualsNegative(){
 		SimpleCalculator calc = new SimpleCalculator();
-		assertEquals(0, calc.multiply(7,0));
+		assertEquals(calc.minus(5,10), -5);
 	}
 
 
