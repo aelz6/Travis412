@@ -30,6 +30,13 @@ public class SimpleCalculatorTest {
 		assertEquals(calc.divide(16, 2), 8);
 	}
 
+	@Test
+	public void testDivideByZero() {
+		SimpleCalculator calc = new SimpleCalculator();
+		assertThrows(ArithmeticException.class, () -> calc.divide(3, 0));
+	}
+
+
 
 
 
