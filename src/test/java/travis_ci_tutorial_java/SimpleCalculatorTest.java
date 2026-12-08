@@ -42,6 +42,12 @@ public class SimpleCalculatorTest {
 		assertEquals(calc.minus(5,10), -5);
 	}
 
+	@Test
+	public void testMultiplyNegatives(){
+		SimpleCalculator calc = new SimpleCalculator();
+		assertEquals(calc.multiply(-6,-3), 18);
+	}
+
 
 
 
