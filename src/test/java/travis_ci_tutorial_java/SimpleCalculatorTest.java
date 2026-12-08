@@ -36,6 +36,12 @@ public class SimpleCalculatorTest {
 		assertThrows(ArithmeticException.class, () -> calc.divide(3, 0));
 	}
 
+	@Test
+	public void testMultiplyByZero(){
+		SimpleCalculator calc = new SimpleCalculator();
+		assertEquals(0, calc.multiply(7,0));
+	}
+
 
 
 
